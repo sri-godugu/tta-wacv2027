@@ -1,6 +1,6 @@
 # When Does Test-Time Adaptation Help? The Synthetic-to-Real Gap in Urban Driving Segmentation
 
-> **📄 Supplementary material: [`wacv_urbanstate_supplementary_ID25.pdf`](wacv_urbanstate_supplementary_ID25.pdf)**
+> **📄 Supplementary material: [`URBANSTATE-25_supp.pdf`](URBANSTATE-25_supp.pdf)**
 > (11 pages: pre-registration protocol, per-condition tables for every approach and architecture, robustness grids,
 > gating tables, the budget campaign with paired intervals, the sky-to-building analyses, qualitative strips, and
 > reproduction details). The main paper's references to "the supplementary" point to this document.
@@ -9,7 +9,7 @@
 
 | What | Where |
 |---|---|
-| Supplementary PDF | [`wacv_urbanstate_supplementary_ID25.pdf`](wacv_urbanstate_supplementary_ID25.pdf) |
+| Supplementary PDF | [`URBANSTATE-25_supp.pdf`](URBANSTATE-25_supp.pdf) |
 | Paper claim → file → script | [`MANIFEST.md`](MANIFEST.md) |
 | Pre-registration documents and analysis log | [`preregistration/`](preregistration/) |
 | Per-condition results and analysis scripts | [`results/`](results/) |
@@ -42,7 +42,7 @@ Every number in the paper and supplementary traces to a released result file and
 ## Layout
 
 ```
-wacv_urbanstate_supplementary_ID25.pdf   supplementary material (11 pages)
+URBANSTATE-25_supp.pdf     supplementary material (11 pages)
 code/                      adaptation methods, models, data loaders, evaluation
   adaptation/              pda.py (PDA), tent.py, dua.py, pseudolabel.py (self-training), oracle.py (supervised reference)
   scripts/evaluate.py      single entry point for every evaluation run (flags recorded in each result's "config")

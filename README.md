@@ -133,7 +133,7 @@ original within 0.02.
 
 ## Pre-registration record
 
-`preregistration/` contains the dated documents written before the corresponding runs (supervised-reference experiment;
+`preregistration/` contains all dated documents written before the corresponding runs (supervised-reference experiment;
 step curve, learning-rate axis, sky-to-building mechanism, Cityscapes-C v2 validation gate, and the statistics-only
 control registered before submission and run afterwards) and `analysis_notes.md`, an append-only log in which every result is tagged REGISTERED, OBSERVED or EXPLORATORY.
 In the released copies, names of the compute infrastructure and absolute file-system paths were replaced with generic

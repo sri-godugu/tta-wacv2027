@@ -27,9 +27,11 @@
 | `render_strip.py` (with the provenance checks) | [`figures/render_strip.py`](figures/render_strip.py); every saved label map is checked against its ground truth before drawing. `figures/fig5_strip.py` is an alias |
 | `csc_v2_release/` | [`benchmark/cityscapes_c_v2/`](benchmark/cityscapes_c_v2/) (generator, root seed, 47,500-row seed + SHA-256 manifest, environment record, README, SHA256SUMS) |
 | `v2s1_lr0` outputs (statistics-only control) | `results/stepcurve/h200/pda_s1_lr0_*` (103 runs, 8 per-image confusion matrices in `per_image_cm/`, bit-identity records in `identity/`); analysis [`results/lr0_control_analysis.py`](results/lr0_control_analysis.py) → [`results/lr0_control.json`](results/lr0_control.json) |
+| S9.3: "[−7.75, −3.60] clustered, B = 2,000" | the registered **joint** bootstrap (corruption types × images, B = 2000, seed-0 sequence of `stepcurve_ci.py`), not the type-clustered scheme of `clustered_bootstrap.py`; computed in `lr0_control_analysis.py`, stored in `lr0_control.json` |
+| S9.3: "the same holds on ACDC rain and snow" | sky→building rates at learning rate 0 match full PDA@1 (rain 21.3% vs 21.2%, snow 22.9% vs 22.7%; vanilla 7.6% / 12.4%); the rate is above vanilla in 99/100 images on each (100/100 on fog), from `lr0_control.json` → `sky_to_building` |
 
 Code, per-condition results, analysis scripts, pre-registration record and the seeded Cityscapes-C v2 benchmark
-for the paper of the same title (anonymous submission). The paper audits test-time adaptation (TTA) for semantic
+for the paper of the same title (WACV 2027 UrbanState workshop). The paper audits test-time adaptation (TTA) for semantic
 segmentation. It measures how adaptation benefit depends on baseline difficulty across 95 Cityscapes-C conditions,
 places seven real adverse conditions (ACDC fog/night/rain/snow, BDD100K rainy/snowy, Foggy Zurich) against that
 synthetic trend, and decomposes the shortfall into recoverable error versus adaptation-signal failure with a
@@ -132,10 +134,10 @@ original within 0.02.
 ## Pre-registration record
 
 `preregistration/` contains the dated documents written before the corresponding runs (supervised-reference experiment;
-step curve, learning-rate axis, sky-to-building mechanism, Cityscapes-C v2 validation gate, and one post-submission
-control) and `analysis_notes.md`, an append-only log in which every result is tagged REGISTERED, OBSERVED or EXPLORATORY.
-For anonymity, names of the compute infrastructure and absolute file-system paths in these documents were replaced with
-generic terms; no other text was changed.
+step curve, learning-rate axis, sky-to-building mechanism, Cityscapes-C v2 validation gate, and the statistics-only
+control registered before submission and run afterwards) and `analysis_notes.md`, an append-only log in which every result is tagged REGISTERED, OBSERVED or EXPLORATORY.
+In the released copies, names of the compute infrastructure and absolute file-system paths were replaced with generic
+terms; no other text was changed.
 
 ## Notes
 
